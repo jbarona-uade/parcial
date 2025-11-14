@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Contacto - Ficha Personal</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/scripts.js" defer></script>
+</head>
+<body>
+<div class="page">
+    <div class="card">
+        <header class="card-header">
+            <div>
+                <h1 class="header-title">Ficha Personal</h1>
+                <p class="header-subtitle">Perfil de Estudiante</p>
+            </div>
+
+            <button
+                    id="themeToggle"
+                    class="moon-btn"
+                    type="button"
+                    aria-label="Cambiar modo oscuro"
+            >
+                <span class="moon-icon">🌙</span>
+            </button>
+        </header>
+
+        <main class="card-main">
+            <section class="profile">
+                <img
+                        src="static/yo.png"
+                        alt="Foto del estudiante"
+                        class="profile-avatar"
+                >
+                <h2 class="profile-name">Jose Barona</h2>
+            </section>
+
+            <nav class="menu">
+                <a href="index.html" class="menu-btn">HOME</a>
+                <a href="notfound.html" class="menu-btn" target="_blank" rel="noopener noreferrer">Local Com</a>
+                <a href="notfound.html" class="menu-btn" target="_blank" rel="noopener noreferrer">Fan Page</a>
+                <a href="contact.html" class="menu-btn menu-btn--active">Contacto</a>
+            </nav>
+
+            <section class="contact">
+                <h2 class="contact-title">Contacto</h2>
+
+                <form id="contactForm" class="contact-form" novalidate>
+                    <div class="contact-row">
+                        <div class="contact-field">
+                            <label for="fullName">Nombre Completo</label>
+                            <input type="text" id="fullName" name="fullName">
+                        </div>
+
+                        <div class="contact-field">
+                            <label for="email">Email</label>
+                            <input type="text" id="email" name="email">
+                        </div>
+                    </div>
+
+                    <div class="contact-field contact-field--textarea">
+                        <label for="comments">Comentarios</label>
+                        <textarea id="comments" name="comments" rows="4"></textarea>
+                    </div>
+
+                    <button type="submit" class="contact-submit">Enviar</button>
+                </form>
+            </section>
+        </main>
+
+        <footer class="card-footer">
+            <span class="footer-text">© 2025 Todos los derechos reservados</span>
+
+            <a
+                    href="https://github.com/jbarona-uade"
+                    class="github-btn"
+                    target="_blank"
+                    rel="noopener noreferrer"
+            >
+                <span class="github-icon">🐱</span>
+                <span>Ver en GitHub</span>
+            </a>
+        </footer>
+    </div>
+</div>
+</body>
+</html>
